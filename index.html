@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="情報学部生のためのPython復習用練習問題サイト。初級から上級まで15問の厳選問題を収録しています。">
+    <title>Python Practice | レベル別練習問題ドリル</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-elements">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <header class="glass-header">
+        <div class="header-container">
+            <h1><i class="fa-brands fa-python"></i> Python Practice</h1>
+            <p>情報学部生のための基礎から応用までの復習ドリル</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="level-tabs glass-panel">
+            <button class="tab-btn active" data-level="beginner">
+                <i class="fa-solid fa-seedling"></i> 初級
+            </button>
+            <button class="tab-btn" data-level="intermediate">
+                <i class="fa-solid fa-tree"></i> 中級
+            </button>
+            <button class="tab-btn" data-level="advanced">
+                <i class="fa-solid fa-fire"></i> 上級
+            </button>
+        </div>
+
+        <div id="questions-container" class="questions-container">
+            <!-- Questions will be dynamically inserted here via JavaScript -->
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Python Practice Project. Built for University Students.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
